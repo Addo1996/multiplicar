@@ -1,0 +1,136 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: "Courier New", monospace;
+    background: #0a0a0a;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    gap: 20px;
+    color: white;
+}
+
+/* PARTE SUPERIOR */
+.top {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+/* BOTÓN */
+.btn {
+    background: #00ffff;
+    color: black;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 20px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 0 15px #00ffff;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #ffff00;
+    box-shadow: 0 0 20px #ffff00;
+    transform: scale(1.05);
+}
+
+/* CONTENEDOR DE TABLA */
+.tabla {
+    width: 100%;
+    max-width: 500px;
+    display: grid;
+    gap: 12px;
+}
+
+/* CADA FILA */
+.fila {
+    background: #111;
+    border: 2px solid #00ffff;
+    padding: 18px;
+    border-radius: 15px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+    color: #00ffff;
+    box-shadow: 0 0 10px rgba(0,255,255,0.3);
+    transition: 0.3s;
+}
+
+.fila:hover {
+    background: #222;
+    color: #ffff00;
+    border-color: #ffff00;
+    box-shadow: 0 0 20px rgba(255,255,0,0.5);
+    transform: scale(1.03);
+}
+
+/* PIE DE PÁGINA */
+footer {
+    margin-top: 20px;
+    color: #00ffff;
+    font-weight: bold;
+    font-size: 14px;
+    text-shadow: 0 0 8px #00ffff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+    .fila {
+        font-size: 18px;
+        padding: 14px;
+    }
+
+    .btn {
+        width: 100%;
+        max-width: 250px;
+    }
+}
+
+/* CONTENEDOR INPUT */
+.inputs {
+    display: flex;
+    justify-content: center;
+}
+
+/* INPUT */
+.inputs input {
+    width: 220px;
+    padding: 14px;
+    border: none;
+    border-radius: 20px;
+    text-align: center;
+    font-size: 15px;
+    font-weight: bold;
+    outline: none;
+    background: #111;
+    color: #00ffff;
+    border: 2px solid #00ffff;
+    box-shadow: 0 0 10px rgba(0,255,255,0.3);
+}
+
+/* PLACEHOLDER */
+.inputs input::placeholder {
+    color: #7ddddd;
+}
+.titulo {
+    color: #ffff00;
+    font-size: 32px;
+    text-align: center;
+    margin: 0;
+    text-shadow: 0 0 10px #ffff00;
+}
+
+.subtitulo {
+    color: #00ffff;
+    text-align: center;
+    margin: 0;
+    font-size: 15px;
+}
